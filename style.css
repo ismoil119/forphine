@@ -1,0 +1,189 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(33, 33, 33);
+}
+.conatainer{
+    max-width: 1920px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+nav{
+    max-width: 1600px;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav_l{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+.nav_l button{
+    width: 60px;
+    height: 60px;
+    background-color: rgba(158, 255, 0, 1);
+    border:none;
+    border-radius: 8px;
+}
+.nav_c{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.nav_c a{
+    text-decoration: none;
+    color:rgb(255, 255, 255);
+}
+.nav_r button{
+    width: 139px;
+    height: 60px;
+    background-color: rgba(158, 255, 0, 1);
+    border:none;
+    border-radius: 8px;
+}
+main{
+    width: 100%;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(./rasmla/Gemini_Generated_Image_ylr2ngylr2ngylr2.jpeg);
+    color: white;
+    padding-top: 90px;
+}
+main h1{
+    font-size: 60px;
+    
+}
+.kam{
+    display: flex;
+    color: grey;
+    background: blur;
+    font-size: 20px;
+    padding-top: 30px;
+    justify-content: center;
+    align-items: center;
+}
+.kam button{
+    width: 140px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: #262626;
+    border: none;
+    color: white;
+}
+.hu{
+    padding-top: 60px;
+    display: flex;
+    gap: 20px;
+}
+.hu button{
+    width: 137px;
+    height: 58px;
+    border-radius: 10px;
+    border: none;
+    background-color: #262626;
+    color: white;
+}
+.hu button:nth-child(2) {
+  background-color: #9EFF00; 
+  color: #000000;       
+}
+.section3{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    padding-top: 70px;
+    align-items: center;
+    justify-content: center;
+}
+.section3 button{
+    width: 286px;
+    height: 42px;
+    border: 1px solid  rgb(47, 47, 47);
+    background-color: #1A1A1A;
+    border-radius: 12px;
+    color: #fff;
+}
+.sectiom4{
+    width: 100%;
+    height: 336px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    background-image: url(./rasmla/Gemini_Generated_Image_tvyzshtvyzshtvyz.jpeg);
+}
+.sectiom4 h1{
+    font-size: 60px;
+}
+.sectiom4 p{
+    padding-top: 30px;
+    font-size: 20px;
+}
+.section5{
+    width: 100%;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    align-items: center;
+    justify-content: center;
+}
+.divjal button:first-of-type {
+    width: 88px;
+    height: 88px;
+    background-color: #262626;
+    border: none;
+    border-radius: 12px;
+    align-self: flex-start;
+}
+@media screen and (max-width: 1700px) {
+ nav{
+    padding: 0 50px;
+ }
+ .nav_l button{
+   background-color: #3090d9;
+ }
+}
+@media screen and (max-width: 1270px) {
+  .imgla img{
+    width: 200px;
+  }
+  .nav_c a{
+        width: 40px;
+    }
+    main h1{
+        font-size: 40px;
+    }
+    .kam{
+        width: 20px;
+    }
+}
+@media screen and (max-width: 1017px) {
+    .imgla img{
+        width: 90px;
+    }
+}
